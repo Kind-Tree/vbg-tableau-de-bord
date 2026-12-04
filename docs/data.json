@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T19:08:31+01:00",
+ "maj": "2026-12-05T00:37:30+01:00",
  "equipes": [
   {
    "nom": "N3M",
@@ -182,16 +182,16 @@
       },
       {
        "rang": 3,
-       "club": "HEOL SANTEC",
-       "pts": 20,
+       "club": "LES NEPTUNES NANTES VOLLEY ASSOCIATION",
+       "pts": 17,
        "j": 8,
-       "g": 7,
-       "p": 1
+       "g": 6,
+       "p": 2
       },
       {
        "rang": 4,
-       "club": "LES NEPTUNES NANTES VOLLEY ASSOCIATION",
-       "pts": 17,
+       "club": "HEOL SANTEC",
+       "pts": 16,
        "j": 8,
        "g": 6,
        "p": 2
@@ -255,10 +255,10 @@
       {
        "rang": 12,
        "club": "CHATEAUBOURG MARPIRE VOLLEY 35",
-       "pts": 0,
+       "pts": 3,
        "j": 8,
-       "g": 0,
-       "p": 8
+       "g": 1,
+       "p": 7
       }
      ],
      "matchs": [
@@ -298,9 +298,7 @@
        "heure": "15:00",
        "j": 1,
        "ext": "CHATEAUBOURG MARPIRE VOLLEY 35",
-       "sd": 3,
-       "se": 0,
-       "sets": "25-18 25-19 25-19"
+       "illisible": true
       },
       {
        "date": "2026-09-27",
@@ -1423,7 +1421,7 @@
    "pts": 6,
    "g": 2,
    "p": 6,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "PNF",
@@ -1431,7 +1429,7 @@
     "date": "2026-12-05",
     "lieu": "E",
     "adv": "LES BLEUETS PORTES DE BRETAGNE VB",
-    "heure": "21:00",
+    "heure": "20:00",
     "salle": "COMPLEXE SPORTIF DE LA SEICHE"
    },
    "resultats": [
@@ -1486,7 +1484,7 @@
      "date": "2026-12-05",
      "lieu": "E",
      "adv": "LES BLEUETS PORTES DE BRETAGNE VB",
-     "heure": "21:00",
+     "heure": "20:00",
      "salle": "COMPLEXE SPORTIF DE LA SEICHE"
     },
     {
@@ -2114,7 +2112,7 @@
       {
        "date": "2026-12-05",
        "dom": "LES BLEUETS PORTES DE BRETAGNE VB",
-       "heure": "21:00",
+       "heure": "20:00",
        "j": 8,
        "ext": "VOLLEY BALL GREGORIEN",
        "salle": "COMPLEXE SPORTIF DE LA SEICHE"
@@ -2138,10 +2136,10 @@
       {
        "date": "2026-12-06",
        "dom": "SAINT-MEDARD TORCE VOLLEY-BALL",
-       "heure": "15:00",
+       "heure": "14:00",
        "j": 8,
        "ext": "CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR",
-       "salle": "SALLE DES SPORTS"
+       "salle": "SALLE GUY FONTAINE"
       },
       {
        "date": "2026-12-06",
@@ -2274,7 +2272,7 @@
       {
        "date": "2027-01-17",
        "dom": "UNION SPORTIVE LAILLE",
-       "heure": "15:00",
+       "heure": "16:00",
        "j": 11,
        "ext": "ETOILE ST LAURENT VB METROPOLE BREST",
        "salle": "ARENA"
@@ -2840,7 +2838,7 @@
    "pts": 11,
    "g": 3,
    "p": 4,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "PRM",
@@ -3862,7 +3860,7 @@
    "pts": 15,
    "g": 5,
    "p": 1,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "D1F",
@@ -3870,7 +3868,7 @@
     "date": "2026-12-05",
     "lieu": "E",
     "adv": "RENNES JA 3",
-    "heure": "18:00",
+    "heure": "15:30",
     "salle": "MARCEL PAGNOL"
    },
    "resultats": [
@@ -3925,7 +3923,7 @@
      "date": "2026-12-05",
      "lieu": "E",
      "adv": "RENNES JA 3",
-     "heure": "18:00",
+     "heure": "15:30",
      "salle": "MARCEL PAGNOL"
     },
     {
@@ -4389,7 +4387,7 @@
       {
        "date": "2026-12-05",
        "dom": "RENNES JA 3",
-       "heure": "18:00",
+       "heure": "15:30",
        "j": 7,
        "ext": "ST GREGOIRE 2",
        "salle": "MARCEL PAGNOL"
@@ -4404,10 +4402,10 @@
       },
       {
        "date": "2026-12-19",
-       "dom": "RENNES JA 3",
+       "dom": "LOUVIGNE DE BAIS 2",
        "j": 8,
-       "ext": "LOUVIGNE DE BAIS 2",
-       "salle": "MARCEL PAGNOL"
+       "ext": "RENNES JA 3",
+       "salle": "SALLE DES SPORTS"
       },
       {
        "date": "2026-12-19",
@@ -4745,11 +4743,11 @@
       },
       {
        "date": "2027-04-17",
-       "dom": "LOUVIGNE DE BAIS 2",
+       "dom": "RENNES JA 3",
        "heure": "18:00",
        "j": 17,
-       "ext": "RENNES JA 3",
-       "salle": "SALLE DES SPORTS"
+       "ext": "LOUVIGNE DE BAIS 2",
+       "salle": "MARCEL PAGNOL"
       },
       {
        "date": "2027-04-17",
@@ -4820,7 +4818,7 @@
    "pts": 6,
    "g": 2,
    "p": 3,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "D2M",
@@ -5203,7 +5201,7 @@
    "pts": 7,
    "g": 2,
    "p": 3,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M18M région",
@@ -5474,7 +5472,7 @@
    "pts": 2,
    "g": 1,
    "p": 0,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M18M départemental",
@@ -5530,27 +5528,27 @@
      "classement": [
       {
        "rang": 1,
-       "club": "PLANCOET (22)",
-       "pts": 6,
-       "j": 2,
-       "g": 2,
+       "club": "LE RHEU 1",
+       "pts": 9,
+       "j": 3,
+       "g": 3,
        "p": 0
       },
       {
        "rang": 2,
-       "club": "LE RHEU 1",
-       "pts": 6,
-       "j": 2,
-       "g": 2,
-       "p": 0
-      },
-      {
-       "rang": 3,
        "club": "COMBOURG",
        "pts": 6,
        "j": 3,
        "g": 2,
        "p": 1
+      },
+      {
+       "rang": 3,
+       "club": "PLANCOET (22)",
+       "pts": 3,
+       "j": 3,
+       "g": 2,
+       "p": 0
       },
       {
        "rang": 4,
@@ -5675,7 +5673,8 @@
        "date": "2026-12-05",
        "dom": "PLANCOET (22)",
        "j": 4,
-       "ext": "LE RHEU 1"
+       "ext": "LE RHEU 1",
+       "illisible": true
       },
       {
        "date": "2026-12-19",
@@ -5706,7 +5705,7 @@
    "pts": 0,
    "g": 0,
    "p": 2,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M18F 1",
@@ -5960,7 +5959,7 @@
    "pts": 5,
    "g": 2,
    "p": 1,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M18F 2",
@@ -6034,9 +6033,9 @@
       {
        "rang": 2,
        "club": "COMBOURG",
-       "pts": 6,
-       "j": 2,
-       "g": 2,
+       "pts": 9,
+       "j": 3,
+       "g": 3,
        "p": 0
       },
       {
@@ -6067,9 +6066,9 @@
        "rang": 6,
        "club": "GUIPEL / LANGAN",
        "pts": 0,
-       "j": 2,
+       "j": 3,
        "g": 0,
-       "p": 2
+       "p": 3
       }
      ],
      "matchs": [
@@ -6104,7 +6103,9 @@
        "dom": "GUIPEL / LANGAN",
        "j": 2,
        "ext": "COMBOURG",
-       "salle": "SALLE DE SPORT MICHELLE SÉVIN"
+       "sd": 1,
+       "se": 3,
+       "sets": "19-25 26-24 6-25 8-25"
       },
       {
        "date": "2026-11-07",
@@ -6201,7 +6202,7 @@
    "pts": 3,
    "g": 1,
    "p": 2,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M15F",
@@ -6447,7 +6448,7 @@
    "pts": 0,
    "g": 0,
    "p": 3,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M15M",
@@ -6627,7 +6628,7 @@
    "pts": 7,
    "g": 2,
    "p": 1,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M13F",
@@ -6635,8 +6636,8 @@
     "date": "2026-12-05",
     "lieu": "E",
     "adv": "LIFFRE US",
-    "heure": null,
-    "salle": "RENNES EC"
+    "heure": "10:30",
+    "salle": "SAINT GREGOIRE complexe sporti"
    },
    "resultats": [
     {
@@ -6663,15 +6664,15 @@
      "date": "2026-12-05",
      "lieu": "E",
      "adv": "LIFFRE US",
-     "heure": null,
-     "salle": "RENNES EC"
+     "heure": "10:30",
+     "salle": "SAINT GREGOIRE complexe sporti"
     },
     {
      "date": "2026-12-05",
      "lieu": "E",
      "adv": "MONTGERMONT VBC 3",
-     "heure": null,
-     "salle": "RENNES EC"
+     "heure": "10:30",
+     "salle": "SAINT GREGOIRE complexe sporti"
     }
    ],
    "attente": [],
@@ -6843,20 +6844,23 @@
       {
        "date": "2026-12-05",
        "dom": "LIFFRE US",
+       "heure": "10:30",
        "j": 3,
        "ext": "VB GREGORIEN",
-       "salle": "RENNES EC"
+       "salle": "SAINT GREGOIRE complexe sporti"
       },
       {
        "date": "2026-12-05",
        "dom": "MONTGERMONT VBC 3",
+       "heure": "10:30",
        "j": 3,
        "ext": "MAEN ROCH VB",
-       "salle": "RENNES EC"
+       "salle": "SAINT GREGOIRE complexe sporti"
       },
       {
        "date": "2026-12-05",
        "dom": "CHATEAUBOURG MARPIRE 35 V 2",
+       "heure": "10:30",
        "j": 3,
        "exempt": true
       },
@@ -6870,13 +6874,15 @@
       {
        "date": "2026-12-05",
        "dom": "MONTGERMONT VBC 3",
+       "heure": "10:30",
        "j": 3,
        "ext": "VB GREGORIEN",
-       "salle": "RENNES EC"
+       "salle": "SAINT GREGOIRE complexe sporti"
       },
       {
        "date": "2026-12-05",
        "dom": "MAEN ROCH VB",
+       "heure": "10:30",
        "j": 3,
        "exempt": true
       },
@@ -6897,7 +6903,7 @@
    "pts": 4,
    "g": 1,
    "p": 2,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "M13M",
@@ -6905,8 +6911,8 @@
     "date": "2026-12-05",
     "lieu": "D",
     "adv": "RENNES TA 1 (masc)",
-    "heure": null,
-    "salle": "RENNES TA"
+    "heure": "14:30",
+    "salle": "gymnase Jean Prouff"
    },
    "resultats": [
     {
@@ -6942,18 +6948,20 @@
      "date": "2026-12-05",
      "lieu": "D",
      "adv": "RENNES TA 1 (masc)",
-     "heure": null,
-     "salle": "RENNES TA"
-    },
+     "heure": "14:30",
+     "salle": "gymnase Jean Prouff"
+    }
+   ],
+   "attente": [
     {
      "date": "2026-12-05",
      "lieu": "D",
      "adv": "RENNES TA 2 (mixte)",
-     "heure": null,
-     "salle": "RENNES TA"
+     "illisible": true,
+     "heure": "14:30",
+     "salle": null
     }
    ],
-   "attente": [],
    "poules": [
     {
      "titre": "M13 masculins et mixtes cuivre D",
@@ -6963,40 +6971,40 @@
       {
        "rang": 1,
        "club": "VB GREGORIEN (masc)",
-       "pts": 6,
-       "j": 3,
-       "g": 3,
+       "pts": 8,
+       "j": 4,
+       "g": 4,
        "p": 0
       },
       {
        "rang": 2,
-       "club": "VE GUIPEL LANGAN 3 (mixte)",
-       "pts": 6,
-       "j": 4,
-       "g": 2,
+       "club": "VIC COMBOURG (mixte)",
+       "pts": 8,
+       "j": 5,
+       "g": 3,
        "p": 2
       },
       {
        "rang": 3,
-       "club": "VIC COMBOURG (mixte)",
-       "pts": 6,
-       "j": 4,
-       "g": 2,
+       "club": "VE GUIPEL LANGAN 3 (mixte)",
+       "pts": 8,
+       "j": 5,
+       "g": 3,
        "p": 2
       },
       {
        "rang": 4,
        "club": "RENNES TA 1 (masc)",
-       "pts": 5,
-       "j": 3,
-       "g": 2,
+       "pts": 7,
+       "j": 4,
+       "g": 3,
        "p": 1
       },
       {
        "rang": 5,
        "club": "RENNES TA 2 (mixte)",
        "pts": 4,
-       "j": 3,
+       "j": 5,
        "g": 1,
        "p": 2
       },
@@ -7004,7 +7012,7 @@
        "rang": 6,
        "club": "ANTRAIN US (mixte)",
        "pts": 3,
-       "j": 3,
+       "j": 5,
        "g": 0,
        "p": 3
       }
@@ -7134,60 +7142,68 @@
       {
        "date": "2026-12-05",
        "dom": "VB GREGORIEN (masc)",
+       "heure": "14:30",
        "j": 3,
        "ext": "RENNES TA 1 (masc)",
-       "salle": "RENNES TA"
+       "salle": "gymnase Jean Prouff"
       },
       {
        "date": "2026-12-05",
        "dom": "ANTRAIN US (mixte)",
+       "heure": "14:30",
        "j": 3,
        "ext": "VE GUIPEL LANGAN 3 (mixte)",
-       "salle": "RENNES TA"
+       "illisible": true
       },
       {
        "date": "2026-12-05",
        "dom": "VIC COMBOURG (mixte)",
+       "heure": "14:30",
        "j": 3,
        "exempt": true
       },
       {
        "date": "2026-12-05",
        "dom": "VB GREGORIEN (masc)",
+       "heure": "14:30",
        "j": 3,
        "ext": "RENNES TA 2 (mixte)",
-       "salle": "RENNES TA"
+       "illisible": true
       },
       {
        "date": "2026-12-05",
        "dom": "ANTRAIN US (mixte)",
+       "heure": "14:30",
        "j": 3,
        "ext": "RENNES TA 1 (masc)",
-       "salle": "RENNES TA"
+       "illisible": true
       },
       {
        "date": "2026-12-05",
        "dom": "VE GUIPEL LANGAN 3 (mixte)",
+       "heure": "14:30",
        "j": 3,
        "exempt": true
       },
       {
        "date": "2026-12-05",
        "dom": "VIC COMBOURG (mixte)",
+       "heure": "14:30",
        "j": 3,
        "ext": "RENNES TA 2 (mixte)",
-       "salle": "RENNES TA"
+       "illisible": true
       }
      ]
     }
    ],
+   "noteResultats": "1 match(s) à lire sur FFvolley (forfait ou score non numérique).",
    "poule": "M13 masculins et mixtes cuivre D · VB GREGORIEN (masc)",
    "rang": 1,
    "sur": 6,
-   "pts": 6,
-   "g": 3,
+   "pts": 8,
+   "g": 4,
    "p": 0,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "Loisir Compet'Lib 1",
@@ -7253,6 +7269,14 @@
      "classement": [
       {
        "rang": 1,
+       "club": "FOUGERES 2",
+       "pts": 8,
+       "j": 3,
+       "g": 3,
+       "p": 0
+      },
+      {
+       "rang": 2,
        "club": "ST GREGOIRE 1",
        "pts": 7,
        "j": 3,
@@ -7260,15 +7284,15 @@
        "p": 1
       },
       {
-       "rang": 2,
-       "club": "FOUGERES 2",
-       "pts": 5,
-       "j": 2,
+       "rang": 3,
+       "club": "LIFFRE 1",
+       "pts": 6,
+       "j": 4,
        "g": 2,
-       "p": 0
+       "p": 2
       },
       {
-       "rang": 3,
+       "rang": 4,
        "club": "RENNES JA 2",
        "pts": 5,
        "j": 4,
@@ -7276,7 +7300,7 @@
        "p": 2
       },
       {
-       "rang": 4,
+       "rang": 5,
        "club": "THORIGNE FOUILLARD 3",
        "pts": 4,
        "j": 4,
@@ -7284,20 +7308,12 @@
        "p": 3
       },
       {
-       "rang": 5,
-       "club": "LIFFRE 1",
-       "pts": 3,
-       "j": 2,
-       "g": 1,
-       "p": 1
-      },
-      {
        "rang": 6,
        "club": "RENNES ASLC 3",
        "pts": 0,
-       "j": 1,
+       "j": 2,
        "g": 0,
-       "p": 1
+       "p": 2
       }
      ],
      "matchs": [
@@ -7350,7 +7366,10 @@
        "date": "2026-10-19",
        "dom": "LIFFRE 1",
        "j": 2,
-       "ext": "RENNES ASLC 3"
+       "ext": "RENNES ASLC 3",
+       "sd": 3,
+       "se": 0,
+       "sets": "25-17 25-19 25-16"
       },
       {
        "date": "2026-11-13",
@@ -7398,7 +7417,9 @@
        "dom": "FOUGERES 2",
        "j": 4,
        "ext": "LIFFRE 1",
-       "salle": "LES COTTERETS"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-20 25-12 25-20"
       },
       {
        "date": "2026-12-11",
@@ -7424,12 +7445,12 @@
     }
    ],
    "poule": "Compet lib' poule Z · ST GREGOIRE 1",
-   "rang": 1,
+   "rang": 2,
    "sur": 6,
    "pts": 7,
    "g": 2,
    "p": 1,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "Loisir Compet'Lib 2",
@@ -7497,9 +7518,9 @@
       {
        "rang": 1,
        "club": "LA CHAPELLE DES FGTZ 1",
-       "pts": 9,
-       "j": 3,
-       "g": 3,
+       "pts": 12,
+       "j": 4,
+       "g": 4,
        "p": 0
       },
       {
@@ -7528,19 +7549,19 @@
       },
       {
        "rang": 5,
-       "club": "RENNES TA 3",
-       "pts": 0,
-       "j": 2,
-       "g": 0,
-       "p": 2
+       "club": "QUEDILLAC",
+       "pts": 2,
+       "j": 4,
+       "g": 1,
+       "p": 3
       },
       {
        "rang": 6,
-       "club": "QUEDILLAC",
-       "pts": 0,
-       "j": 3,
+       "club": "RENNES TA 3",
+       "pts": 1,
+       "j": 4,
        "g": 0,
-       "p": 3
+       "p": 4
       }
      ],
      "matchs": [
@@ -7603,7 +7624,9 @@
        "dom": "RENNES TA 3",
        "j": 3,
        "ext": "QUEDILLAC",
-       "salle": "SALLE PARQUET"
+       "sd": 2,
+       "se": 3,
+       "sets": "25-22 23-25 25-22 14-25 7-15"
       },
       {
        "date": "2026-11-09",
@@ -7627,7 +7650,10 @@
        "date": "2026-11-23",
        "dom": "LA CHAPELLE DES FGTZ 1",
        "j": 4,
-       "ext": "RENNES TA 3"
+       "ext": "RENNES TA 3",
+       "sd": 3,
+       "se": 0,
+       "sets": "25-8 25-18 25-16"
       },
       {
        "date": "2026-11-23",
@@ -7675,7 +7701,7 @@
    "pts": 4,
    "g": 1,
    "p": 3,
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   }
  ],
  "coupes": [
@@ -7821,7 +7847,7 @@
        "dom": "CLUB SPORTIF MENNECY",
        "heure": "20:00",
        "ext": "CNM CHARENTON",
-       "salle": "GYMNASE ALEXANDRE RIDEAU 2"
+       "salle": "GYMNASE NIKOLA KARABATIC"
       },
       {
        "date": "2026-12-12",
@@ -7833,7 +7859,7 @@
       {
        "date": "2026-12-12",
        "dom": "VOLLEY CLUB MARCQ BAROEUL",
-       "heure": "20:00",
+       "heure": "15:00",
        "ext": "VC BELLAING/PORTE DU HAINAUT",
        "salle": "SAINT EXUPERY"
       },
@@ -7861,7 +7887,7 @@
       {
        "date": "2026-12-12",
        "dom": "ROYAN ATLANTIQUE VOLLEY-BALL",
-       "heure": "20:00",
+       "heure": "14:00",
        "ext": "SPORT ATHLETIQUE MERIGNACAIS",
        "salle": "ESPACE CORDOUAN"
       },
@@ -7911,7 +7937,7 @@
     }
    ],
    "equipe": "N3M",
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "Coupe de Bretagne M18M",
@@ -8039,7 +8065,7 @@
     }
    ],
    "equipe": "M18M région",
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   },
   {
    "nom": "Coupe CD35 masculine",
@@ -8169,7 +8195,7 @@
     }
    ],
    "equipe": "PRM",
-   "lu": "2026-11-30T19:08:31+01:00"
+   "lu": "2026-12-05T00:37:30+01:00"
   }
  ],
  "nonsuivies": [
@@ -8177,6 +8203,11 @@
    "code": "CPO",
    "libelle": "M18M performance poule D",
    "source": "page club"
+  },
+  {
+   "code": "MMC",
+   "libelle": "Coupe de bretagne M15M pc",
+   "source": "page hebdo"
   }
  ],
  "salles_club": [
