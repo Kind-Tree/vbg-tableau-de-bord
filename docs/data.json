@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T19:14:37+01:00",
+ "maj": "2026-12-12T09:33:29+01:00",
  "equipes": [
   {
    "nom": "N3M",
@@ -802,9 +802,9 @@
        "salle": "GYMNASE CDT BOUGOUIN"
       },
       {
-       "date": "2026-12-20",
+       "date": "2026-12-19",
        "dom": "CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR 2",
-       "heure": "15:00",
+       "heure": "18:00",
        "j": 10,
        "ext": "SAINT-RENAN IROISE VOLLEY",
        "salle": "GYMNASE DE BEAUFEUILLAGE"
@@ -1426,7 +1426,7 @@
    "pts": 9,
    "g": 3,
    "p": 6,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "PNF",
@@ -2848,7 +2848,7 @@
    "pts": 14,
    "g": 4,
    "p": 4,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "PRM",
@@ -3491,10 +3491,10 @@
       {
        "date": "2027-01-09",
        "dom": "RENNES CPB 4",
-       "heure": "18:30",
+       "heure": "21:00",
        "j": 9,
        "ext": "LIFFRE 1",
-       "salle": "STADE CDT BOUGOUIN"
+       "salle": "ECHANGE"
       },
       {
        "date": "2027-01-09",
@@ -3590,7 +3590,7 @@
        "heure": "18:30",
        "j": 12,
        "ext": "VALLONS de VILAINE 1",
-       "salle": "STADE CDT BOUGOUIN"
+       "salle": "ECHANGE"
       },
       {
        "date": "2027-02-13",
@@ -3806,7 +3806,7 @@
        "heure": "18:30",
        "j": 17,
        "ext": "LAILLE 1",
-       "salle": "STADE CDT BOUGOUIN"
+       "salle": "ECHANGE"
       },
       {
        "date": "2027-04-17",
@@ -3873,7 +3873,7 @@
    "pts": 18,
    "g": 6,
    "p": 1,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "D1F",
@@ -4437,10 +4437,10 @@
       {
        "date": "2026-12-19",
        "dom": "MAEN ROCH 1",
-       "heure": "21:00",
+       "heure": "18:30",
        "j": 8,
        "ext": "JANZE CORPS NUDS 1",
-       "salle": "la brionnière"
+       "salle": "SALLE DES SPORTS DE TREMBLAY"
       },
       {
        "date": "2027-01-09",
@@ -4831,7 +4831,7 @@
    "pts": 8,
    "g": 3,
    "p": 3,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "D2M",
@@ -5206,7 +5206,7 @@
    "pts": 8,
    "g": 2,
    "p": 4,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M18M région",
@@ -5477,7 +5477,7 @@
    "pts": 2,
    "g": 1,
    "p": 0,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M18M départemental",
@@ -5713,7 +5713,7 @@
    "pts": 0,
    "g": 0,
    "p": 2,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M18F 1",
@@ -5972,7 +5972,7 @@
    "pts": 5,
    "g": 2,
    "p": 1,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M18F 2",
@@ -6224,7 +6224,7 @@
    "pts": 6,
    "g": 2,
    "p": 2,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M15F",
@@ -6470,7 +6470,7 @@
    "pts": 0,
    "g": 0,
    "p": 3,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M15M",
@@ -6650,285 +6650,230 @@
    "pts": 7,
    "g": 2,
    "p": 1,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M13F",
-   "prochain": null,
-   "resultats": [
+   "prochain": {
+    "date": "2027-01-16",
+    "lieu": "E",
+    "adv": "PIPRIAC ESC 2",
+    "heure": null,
+    "salle": "PIPRIAC"
+   },
+   "resultats": [],
+   "avenir": [
     {
-     "date": "2026-12-05",
+     "date": "2027-01-16",
      "lieu": "E",
-     "adv": "MONTGERMONT VBC 3",
-     "pour": 2,
-     "contre": 1,
-     "sets": "25-21 19-25 21-19",
-     "heure": "10:30"
+     "adv": "PIPRIAC ESC 2",
+     "heure": null,
+     "salle": "PIPRIAC"
     },
     {
-     "date": "2026-12-05",
-     "lieu": "E",
-     "adv": "LIFFRE US",
-     "pour": 0,
-     "contre": 2,
-     "sets": "14-25 11-25",
-     "heure": "10:30"
-    },
-    {
-     "date": "2026-11-21",
-     "lieu": "E",
-     "adv": "CHATEAUBOURG MARPIRE 35 V 2",
-     "pour": 0,
-     "contre": 2,
-     "sets": "17-25 10-25",
-     "heure": null
-    },
-    {
-     "date": "2026-11-07",
+     "date": "2027-01-16",
      "lieu": "D",
-     "adv": "MAEN ROCH VB",
-     "pour": 0,
-     "contre": 2,
-     "sets": "15-25 20-25",
-     "heure": null
+     "adv": "CHATEAUGIRON US",
+     "heure": null,
+     "salle": "PIPRIAC"
+    },
+    {
+     "date": "2027-01-30",
+     "lieu": "D",
+     "adv": "CHATEAUBOURG MARPIRE 35 V 2",
+     "heure": null,
+     "salle": "GUICHEN JP Loussarn"
+    },
+    {
+     "date": "2027-01-30",
+     "lieu": "E",
+     "adv": "GUICHEN VB",
+     "heure": null,
+     "salle": "GUICHEN JP Loussarn"
+    },
+    {
+     "date": "2027-01-30",
+     "lieu": "E",
+     "adv": "PIPRIAC ESC 2",
+     "heure": null,
+     "salle": "GUICHEN JP Loussarn"
+    },
+    {
+     "date": "2027-02-13",
+     "lieu": "D",
+     "adv": "CHATEAUGIRON US",
+     "heure": null,
+     "salle": "MARPIRE salle des sports"
+    },
+    {
+     "date": "2027-02-13",
+     "lieu": "D",
+     "adv": "CHATEAUBOURG MARPIRE 35 V 2",
+     "heure": null,
+     "salle": "MARPIRE salle des sports"
+    },
+    {
+     "date": "2027-02-13",
+     "lieu": "E",
+     "adv": "GUICHEN VB",
+     "heure": null,
+     "salle": "MARPIRE salle des sports"
     }
    ],
-   "avenir": [],
    "attente": [],
    "poules": [
     {
      "titre": "M13 féminines bronze poule C",
      "nous": "VB GREGORIEN",
      "active": true,
-     "classement": [
-      {
-       "rang": 1,
-       "club": "MAEN ROCH VB",
-       "pts": 9,
-       "j": 5,
-       "g": 4,
-       "p": 1
-      },
-      {
-       "rang": 2,
-       "club": "LIFFRE US",
-       "pts": 8,
-       "j": 5,
-       "g": 3,
-       "p": 2
-      },
-      {
-       "rang": 3,
-       "club": "CHATEAUBOURG MARPIRE 35 V 2",
-       "pts": 8,
-       "j": 5,
-       "g": 3,
-       "p": 2
-      },
-      {
-       "rang": 4,
-       "club": "MONTGERMONT VBC 3",
-       "pts": 8,
-       "j": 5,
-       "g": 3,
-       "p": 2
-      },
-      {
-       "rang": 5,
-       "club": "VB GREGORIEN",
-       "pts": 7,
-       "j": 5,
-       "g": 2,
-       "p": 3
-      },
-      {
-       "rang": 6,
-       "club": "RENNNES EC 2",
-       "pts": 0,
-       "j": 5,
-       "g": 0,
-       "p": 0
-      }
-     ],
+     "classement": [],
      "matchs": [
       {
-       "date": "2026-11-07",
-       "dom": "LIFFRE US",
-       "j": 1,
-       "ext": "MONTGERMONT VBC 3",
-       "sd": 1,
-       "se": 2,
-       "sets": "26-28 26-24 12-15"
-      },
-      {
-       "date": "2026-11-07",
-       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
-       "j": 1,
-       "ext": "MAEN ROCH VB",
-       "sd": 1,
-       "se": 2,
-       "sets": "25-17 21-25 13-15"
-      },
-      {
-       "date": "2026-11-07",
-       "dom": "VB GREGORIEN",
-       "j": 1,
-       "ext": "RENNNES EC 2",
-       "illisible": true
-      },
-      {
-       "date": "2026-11-07",
-       "dom": "LIFFRE US",
-       "j": 1,
-       "exempt": true
-      },
-      {
-       "date": "2026-11-07",
-       "dom": "MONTGERMONT VBC 3",
+       "date": "2027-01-16",
+       "dom": "GUICHEN VB",
        "j": 1,
        "ext": "CHATEAUBOURG MARPIRE 35 V 2",
-       "sd": 2,
-       "se": 0,
-       "sets": "25-16 25-12"
+       "salle": "PIPRIAC"
       },
       {
-       "date": "2026-11-07",
+       "date": "2027-01-16",
+       "dom": "PIPRIAC ESC 2",
+       "j": 1,
+       "ext": "VB GREGORIEN",
+       "salle": "PIPRIAC"
+      },
+      {
+       "date": "2027-01-16",
+       "dom": "GUICHEN VB",
+       "j": 1,
+       "ext": "CHATEAUGIRON US",
+       "salle": "PIPRIAC"
+      },
+      {
+       "date": "2027-01-16",
+       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
+       "j": 1,
+       "ext": "PIPRIAC ESC 2",
+       "salle": "PIPRIAC"
+      },
+      {
+       "date": "2027-01-16",
        "dom": "VB GREGORIEN",
        "j": 1,
-       "ext": "MAEN ROCH VB",
-       "sd": 0,
-       "se": 2,
-       "sets": "15-25 20-25"
+       "ext": "CHATEAUGIRON US",
+       "salle": "PIPRIAC"
       },
       {
-       "date": "2026-11-07",
-       "dom": "RENNNES EC 2",
+       "date": "2027-01-16",
+       "dom": "GUICHEN VB",
        "j": 1,
-       "exempt": true
+       "ext": "PIPRIAC ESC 2",
+       "salle": "PIPRIAC"
       },
       {
-       "date": "2026-11-21",
-       "dom": "LIFFRE US",
+       "date": "2027-01-16",
+       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
+       "j": 1,
+       "ext": "CHATEAUGIRON US",
+       "salle": "PIPRIAC"
+      },
+      {
+       "date": "2027-01-30",
+       "dom": "VB GREGORIEN",
        "j": 2,
        "ext": "CHATEAUBOURG MARPIRE 35 V 2",
-       "sd": 1,
-       "se": 2,
-       "sets": "26-24 14-25 5-15"
+       "salle": "GUICHEN JP Loussarn"
       },
       {
-       "date": "2026-11-21",
-       "dom": "MONTGERMONT VBC 3",
+       "date": "2027-01-30",
+       "dom": "PIPRIAC ESC 2",
        "j": 2,
-       "exempt": true
+       "ext": "CHATEAUGIRON US",
+       "salle": "GUICHEN JP Loussarn"
       },
       {
-       "date": "2026-11-21",
-       "dom": "MAEN ROCH VB",
-       "j": 2,
-       "ext": "RENNNES EC 2",
-       "illisible": true
-      },
-      {
-       "date": "2026-11-21",
-       "dom": "MAEN ROCH VB",
-       "j": 2,
-       "ext": "LIFFRE US",
-       "sd": 0,
-       "se": 2,
-       "sets": "19-25 12-25"
-      },
-      {
-       "date": "2026-11-21",
-       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
+       "date": "2027-01-30",
+       "dom": "GUICHEN VB",
        "j": 2,
        "ext": "VB GREGORIEN",
-       "sd": 2,
-       "se": 0,
-       "sets": "25-17 25-10",
-       "heure_saisie": "14:00"
+       "salle": "GUICHEN JP Loussarn"
       },
       {
-       "date": "2026-11-21",
-       "dom": "MONTGERMONT VBC 3",
+       "date": "2027-01-30",
+       "dom": "GUICHEN VB",
        "j": 2,
-       "ext": "RENNNES EC 2",
-       "illisible": true
+       "ext": "CHATEAUBOURG MARPIRE 35 V 2",
+       "salle": "GUICHEN JP Loussarn"
       },
       {
-       "date": "2026-11-21",
+       "date": "2027-01-30",
+       "dom": "PIPRIAC ESC 2",
+       "j": 2,
+       "ext": "VB GREGORIEN",
+       "salle": "GUICHEN JP Loussarn"
+      },
+      {
+       "date": "2027-01-30",
+       "dom": "GUICHEN VB",
+       "j": 2,
+       "ext": "CHATEAUGIRON US",
+       "salle": "GUICHEN JP Loussarn"
+      },
+      {
+       "date": "2027-01-30",
+       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
+       "j": 2,
+       "ext": "PIPRIAC ESC 2",
+       "salle": "GUICHEN JP Loussarn"
+      },
+      {
+       "date": "2027-02-13",
        "dom": "VB GREGORIEN",
-       "j": 2,
-       "exempt": true
-      },
-      {
-       "date": "2026-12-05",
-       "dom": "LIFFRE US",
-       "heure": "10:30",
        "j": 3,
-       "ext": "VB GREGORIEN",
-       "sd": 2,
-       "se": 0,
-       "sets": "25-14 25-11"
+       "ext": "CHATEAUGIRON US",
+       "salle": "MARPIRE salle des sports"
       },
       {
-       "date": "2026-12-05",
-       "dom": "MONTGERMONT VBC 3",
-       "heure": "10:30",
+       "date": "2027-02-13",
+       "dom": "GUICHEN VB",
        "j": 3,
-       "ext": "MAEN ROCH VB",
-       "sd": 0,
-       "se": 2,
-       "sets": "27-29 18-25"
+       "ext": "PIPRIAC ESC 2",
+       "salle": "MARPIRE salle des sports"
       },
       {
-       "date": "2026-12-05",
-       "dom": "CHATEAUBOURG MARPIRE 35 V 2",
-       "heure": "10:30",
-       "j": 3,
-       "exempt": true
-      },
-      {
-       "date": "2026-12-05",
-       "dom": "LIFFRE US",
-       "j": 3,
-       "ext": "RENNNES EC 2",
-       "illisible": true
-      },
-      {
-       "date": "2026-12-05",
-       "dom": "MONTGERMONT VBC 3",
-       "heure": "10:30",
-       "j": 3,
-       "ext": "VB GREGORIEN",
-       "sd": 1,
-       "se": 2,
-       "sets": "21-25 25-19 19-21"
-      },
-      {
-       "date": "2026-12-05",
-       "dom": "MAEN ROCH VB",
-       "heure": "10:30",
-       "j": 3,
-       "exempt": true
-      },
-      {
-       "date": "2026-12-05",
+       "date": "2027-02-13",
        "dom": "CHATEAUBOURG MARPIRE 35 V 2",
        "j": 3,
-       "ext": "RENNNES EC 2",
-       "illisible": true
+       "ext": "CHATEAUGIRON US",
+       "salle": "MARPIRE salle des sports"
+      },
+      {
+       "date": "2027-02-13",
+       "dom": "VB GREGORIEN",
+       "j": 3,
+       "ext": "CHATEAUBOURG MARPIRE 35 V 2",
+       "salle": "MARPIRE salle des sports"
+      },
+      {
+       "date": "2027-02-13",
+       "dom": "PIPRIAC ESC 2",
+       "j": 3,
+       "ext": "CHATEAUGIRON US",
+       "salle": "MARPIRE salle des sports"
+      },
+      {
+       "date": "2027-02-13",
+       "dom": "GUICHEN VB",
+       "j": 3,
+       "ext": "VB GREGORIEN",
+       "salle": "MARPIRE salle des sports"
       }
      ]
     }
    ],
-   "noteResultats": "1 match(s) à lire sur FFvolley (forfait ou score non numérique).",
    "poule": "M13 féminines bronze poule C · VB GREGORIEN",
-   "rang": 5,
-   "sur": 6,
-   "pts": 7,
-   "g": 2,
-   "p": 3,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "noteRang": "Classement de la poule pas encore publié.",
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "M13M",
@@ -7225,18 +7170,23 @@
    "pts": 10,
    "g": 5,
    "p": 0,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-07T19:14:37+01:00",
+   "nonlu": true,
+   "raison": "aucun match du club dans BMD"
   },
   {
    "nom": "Loisir Compet'Lib 1",
-   "prochain": {
-    "date": "2026-12-07",
-    "lieu": "E",
-    "adv": "LIFFRE 1",
-    "heure": null,
-    "salle": null
-   },
+   "prochain": null,
    "resultats": [
+    {
+     "date": "2026-12-07",
+     "lieu": "E",
+     "adv": "LIFFRE 1",
+     "pour": 3,
+     "contre": 0,
+     "sets": "25-22 27-25 25-16",
+     "heure": null
+    },
     {
      "date": "2026-11-09",
      "lieu": "E",
@@ -7265,15 +7215,7 @@
      "heure": null
     }
    ],
-   "avenir": [
-    {
-     "date": "2026-12-07",
-     "lieu": "E",
-     "adv": "LIFFRE 1",
-     "heure": null,
-     "salle": null
-    }
-   ],
+   "avenir": [],
    "attente": [],
    "poules": [
     {
@@ -7284,50 +7226,50 @@
       {
        "rang": 1,
        "club": "FOUGERES 2",
-       "pts": 8,
-       "j": 3,
-       "g": 3,
+       "pts": 10,
+       "j": 4,
+       "g": 4,
        "p": 0
       },
       {
        "rang": 2,
        "club": "ST GREGOIRE 1",
-       "pts": 7,
-       "j": 3,
-       "g": 2,
+       "pts": 10,
+       "j": 4,
+       "g": 3,
        "p": 1
       },
       {
        "rang": 3,
-       "club": "LIFFRE 1",
-       "pts": 6,
-       "j": 4,
-       "g": 2,
+       "club": "RENNES JA 2",
+       "pts": 8,
+       "j": 5,
+       "g": 3,
        "p": 2
       },
       {
        "rang": 4,
-       "club": "RENNES JA 2",
-       "pts": 5,
-       "j": 4,
+       "club": "LIFFRE 1",
+       "pts": 6,
+       "j": 5,
        "g": 2,
-       "p": 2
+       "p": 3
       },
       {
        "rang": 5,
        "club": "THORIGNE FOUILLARD 3",
-       "pts": 4,
-       "j": 4,
+       "pts": 5,
+       "j": 5,
        "g": 1,
-       "p": 3
+       "p": 4
       },
       {
        "rang": 6,
        "club": "RENNES ASLC 3",
        "pts": 0,
-       "j": 2,
+       "j": 3,
        "g": 0,
-       "p": 2
+       "p": 3
       }
      ],
      "matchs": [
@@ -7441,19 +7383,27 @@
        "heure": "20:45",
        "j": 5,
        "ext": "FOUGERES 2",
-       "salle": "SALLE DES LONGRAIS"
+       "sd": 2,
+       "se": 3,
+       "sets": "25-16 18-25 25-18 21-25 14-16"
       },
       {
        "date": "2026-12-07",
        "dom": "LIFFRE 1",
        "j": 5,
-       "ext": "ST GREGOIRE 1"
+       "ext": "ST GREGOIRE 1",
+       "sd": 0,
+       "se": 3,
+       "sets": "22-25 25-27 16-25"
       },
       {
        "date": "2026-12-07",
        "dom": "RENNES ASLC 3",
        "j": 5,
-       "ext": "RENNES JA 2"
+       "ext": "RENNES JA 2",
+       "sd": 1,
+       "se": 3,
+       "sets": "27-25 12-25 17-25 8-25"
       }
      ]
     }
@@ -7461,21 +7411,24 @@
    "poule": "Compet lib' poule Z · ST GREGOIRE 1",
    "rang": 2,
    "sur": 6,
-   "pts": 7,
-   "g": 2,
+   "pts": 10,
+   "g": 3,
    "p": 1,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "Loisir Compet'Lib 2",
-   "prochain": {
-    "date": "2026-12-07",
-    "lieu": "E",
-    "adv": "RENNES TA 3",
-    "heure": null,
-    "salle": "SALLE PARQUET"
-   },
+   "prochain": null,
    "resultats": [
+    {
+     "date": "2026-12-07",
+     "lieu": "E",
+     "adv": "RENNES TA 3",
+     "pour": 1,
+     "contre": 3,
+     "sets": "14-25 23-25 25-22 22-25",
+     "heure": null
+    },
     {
      "date": "2026-11-23",
      "lieu": "D",
@@ -7513,15 +7466,7 @@
      "heure": null
     }
    ],
-   "avenir": [
-    {
-     "date": "2026-12-07",
-     "lieu": "E",
-     "adv": "RENNES TA 3",
-     "heure": null,
-     "salle": "SALLE PARQUET"
-    }
-   ],
+   "avenir": [],
    "attente": [],
    "poules": [
     {
@@ -7532,49 +7477,49 @@
       {
        "rang": 1,
        "club": "LA CHAPELLE DES FGTZ 1",
-       "pts": 12,
-       "j": 4,
-       "g": 4,
+       "pts": 15,
+       "j": 5,
+       "g": 5,
        "p": 0
       },
       {
        "rang": 2,
        "club": "LA CANE VOLLEY 3",
        "pts": 9,
-       "j": 4,
+       "j": 5,
        "g": 3,
-       "p": 1
+       "p": 2
       },
       {
        "rang": 3,
        "club": "GEVEZE 2",
        "pts": 8,
-       "j": 4,
+       "j": 5,
        "g": 3,
-       "p": 1
+       "p": 2
       },
       {
        "rang": 4,
-       "club": "ST GREGOIRE 2",
-       "pts": 4,
-       "j": 4,
-       "g": 1,
+       "club": "QUEDILLAC",
+       "pts": 5,
+       "j": 5,
+       "g": 2,
        "p": 3
       },
       {
        "rang": 5,
-       "club": "QUEDILLAC",
-       "pts": 2,
-       "j": 4,
+       "club": "ST GREGOIRE 2",
+       "pts": 4,
+       "j": 5,
        "g": 1,
-       "p": 3
+       "p": 4
       },
       {
        "rang": 6,
        "club": "RENNES TA 3",
-       "pts": 1,
-       "j": 4,
-       "g": 0,
+       "pts": 4,
+       "j": 5,
+       "g": 1,
        "p": 4
       }
      ],
@@ -7692,30 +7637,38 @@
        "dom": "RENNES TA 3",
        "j": 5,
        "ext": "ST GREGOIRE 2",
-       "salle": "SALLE PARQUET"
+       "sd": 3,
+       "se": 1,
+       "sets": "25-14 25-23 22-25 25-22"
       },
       {
        "date": "2026-12-07",
        "dom": "QUEDILLAC",
        "j": 5,
-       "ext": "LA CANE VOLLEY 3"
+       "ext": "LA CANE VOLLEY 3",
+       "sd": 3,
+       "se": 0,
+       "sets": "25-22 25-11 25-21"
       },
       {
        "date": "2026-12-07",
        "dom": "GEVEZE 2",
        "j": 5,
-       "ext": "LA CHAPELLE DES FGTZ 1"
+       "ext": "LA CHAPELLE DES FGTZ 1",
+       "sd": 1,
+       "se": 3,
+       "sets": "18-25 25-19 18-25 22-25"
       }
      ]
     }
    ],
    "poule": "Compet lib' poule X · ST GREGOIRE 2",
-   "rang": 4,
+   "rang": 5,
    "sur": 6,
    "pts": 4,
    "g": 1,
-   "p": 3,
-   "lu": "2026-12-07T19:14:37+01:00"
+   "p": 4,
+   "lu": "2026-12-12T09:33:29+01:00"
   }
  ],
  "coupes": [
@@ -7725,8 +7678,8 @@
     "date": "2026-12-12",
     "lieu": "D",
     "adv": "C'CHARTRES VOLLEY",
-    "heure": "20:00",
-    "salle": "COSEC"
+    "heure": "19:00",
+    "salle": "RICOQUAIS"
    },
    "resultats": [
     {
@@ -7744,8 +7697,8 @@
      "date": "2026-12-12",
      "lieu": "D",
      "adv": "C'CHARTRES VOLLEY",
-     "heure": "20:00",
-     "salle": "COSEC"
+     "heure": "19:00",
+     "salle": "RICOQUAIS"
     }
    ],
    "attente": [],
@@ -7929,9 +7882,9 @@
       {
        "date": "2026-12-12",
        "dom": "VOLLEY BALL GREGORIEN",
-       "heure": "20:00",
+       "heure": "19:00",
        "ext": "C'CHARTRES VOLLEY",
-       "salle": "COSEC"
+       "salle": "RICOQUAIS"
       },
       {
        "date": "2026-12-12",
@@ -7951,7 +7904,7 @@
     }
    ],
    "equipe": "N3M",
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "Coupe de Bretagne M18M",
@@ -8079,15 +8032,15 @@
     }
    ],
    "equipe": "M18M région",
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   },
   {
    "nom": "Coupe CD35 masculine",
    "prochain": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "lieu": "E",
     "adv": "ROMILLE 1",
-    "heure": null,
+    "heure": "16:30",
     "salle": "SALLE ANITA CONTI"
    },
    "resultats": [
@@ -8103,10 +8056,10 @@
    ],
    "avenir": [
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "lieu": "E",
      "adv": "ROMILLE 1",
-     "heure": null,
+     "heure": "16:30",
      "salle": "SALLE ANITA CONTI"
     },
     {
@@ -8178,8 +8131,9 @@
        "sets": "16-25 19-25 25-23 25-19 11-15"
       },
       {
-       "date": "2026-12-12",
+       "date": "2026-12-13",
        "dom": "ROMILLE 1",
+       "heure": "16:30",
        "j": 2,
        "ext": "ST GREGOIRE 2",
        "salle": "SALLE ANITA CONTI"
@@ -8187,6 +8141,7 @@
       {
        "date": "2026-12-12",
        "dom": "RENNES JA 3",
+       "heure": "18:00",
        "j": 2,
        "ext": "BROCELIANDE 1",
        "salle": "MARCEL PAGNOL"
@@ -8209,19 +8164,29 @@
     }
    ],
    "equipe": "PRM",
-   "lu": "2026-12-07T19:14:37+01:00"
+   "lu": "2026-12-12T09:33:29+01:00"
   }
  ],
  "nonsuivies": [
   {
-   "code": "CPO",
-   "libelle": "M18M performance poule D",
+   "code": "3MA",
+   "libelle": "D3 masculine 2e phase",
    "source": "page club"
   },
   {
-   "code": "MMC",
-   "libelle": "Coupe de bretagne M15M pc",
+   "code": "BCC",
+   "libelle": "Coupe de bretagne M18M pc",
    "source": "page hebdo"
+  },
+  {
+   "code": "BMB",
+   "libelle": "M13 masculins et mixtes bronze B",
+   "source": "page club"
+  },
+  {
+   "code": "CPO",
+   "libelle": "M18M performance poule D",
+   "source": "page club"
   }
  ],
  "salles_club": [
