@@ -33,4 +33,3 @@ Page web mobile du Volley-Ball Grégorien : programme de la saison, fiche de cha
 | `MODE-D-EMPLOI.md`, `SAISON.md` | Utilisation ; changement de saison |
 | `CLAUDE.md`, `ETAT.md`, `IDEES.md`, `INSTALLATION.md` | Socle : règles, état, envies, reprise sur PC neuf |
 | `dossier_revue/` | Dossier de revue, local, hors Git |
-| `..\_archives\volley-vbg\` | Archives de conception, hors projet |
