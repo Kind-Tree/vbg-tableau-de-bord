@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T01:16:34+01:00",
+ "maj": "2026-12-18T21:55:21+01:00",
  "equipes": [
   {
    "nom": "N3M",
@@ -1060,7 +1060,7 @@
       {
        "date": "2027-02-21",
        "dom": "C.P.B. RENNES 35",
-       "heure": "16:00",
+       "heure": "15:00",
        "j": 15,
        "ext": "RENNES ETUDIANTS CLUB 3",
        "salle": "GYMNASE CDT BOUGOUIN"
@@ -1103,7 +1103,7 @@
        "heure": "13:30",
        "j": 16,
        "ext": "SAINT-RENAN IROISE VOLLEY",
-       "salle": "COURTEMANCHE"
+       "salle": "SALLE COLETTE BESSON"
       },
       {
        "date": "2027-02-28",
@@ -1236,7 +1236,7 @@
       {
        "date": "2027-03-28",
        "dom": "C.P.B. RENNES 35",
-       "heure": "16:00",
+       "heure": "15:00",
        "j": 19,
        "ext": "HEOL SANTEC",
        "salle": "GYMNASE CDT BOUGOUIN"
@@ -1426,7 +1426,7 @@
    "pts": 9,
    "g": 3,
    "p": 6,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "PNF",
@@ -2612,7 +2612,7 @@
       {
        "date": "2027-04-11",
        "dom": "C.P.B. RENNES 35",
-       "heure": "12:30",
+       "heure": "15:00",
        "j": 18,
        "ext": "E.SP. CANTON DE PIPRIAC V.B.",
        "salle": "CDT BOUGOUIN"
@@ -2850,7 +2850,7 @@
    "pts": 14,
    "g": 4,
    "p": 4,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "PRM",
@@ -3875,7 +3875,7 @@
    "pts": 18,
    "g": 6,
    "p": 1,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "D1F",
@@ -4833,7 +4833,7 @@
    "pts": 8,
    "g": 3,
    "p": 3,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "D2M",
@@ -5208,7 +5208,7 @@
    "pts": 8,
    "g": 2,
    "p": 4,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M18M région",
@@ -5479,18 +5479,21 @@
    "pts": 2,
    "g": 1,
    "p": 0,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M18M départemental",
-   "prochain": {
-    "date": "2026-12-19",
-    "lieu": "E",
-    "adv": "LE RHEU 1",
-    "heure": null,
-    "salle": "GYMNASE DU COSEC"
-   },
+   "prochain": null,
    "resultats": [
+    {
+     "date": "2026-12-19",
+     "lieu": "E",
+     "adv": "LE RHEU 1",
+     "pour": 0,
+     "contre": 3,
+     "sets": "0-25 0-25 0-25",
+     "heure": null
+    },
     {
      "date": "2026-11-21",
      "lieu": "E",
@@ -5510,15 +5513,7 @@
      "heure": null
     }
    ],
-   "avenir": [
-    {
-     "date": "2026-12-19",
-     "lieu": "E",
-     "adv": "LE RHEU 1",
-     "heure": null,
-     "salle": "GYMNASE DU COSEC"
-    }
-   ],
+   "avenir": [],
    "attente": [],
    "poules": [
     {
@@ -5528,6 +5523,14 @@
      "classement": [
       {
        "rang": 1,
+       "club": "LE RHEU 1",
+       "pts": 15,
+       "j": 5,
+       "g": 5,
+       "p": 0
+      },
+      {
+       "rang": 2,
        "club": "COMBOURG",
        "pts": 12,
        "j": 5,
@@ -5535,20 +5538,12 @@
        "p": 1
       },
       {
-       "rang": 2,
-       "club": "LE RHEU 1",
-       "pts": 9,
-       "j": 3,
-       "g": 3,
-       "p": 0
-      },
-      {
        "rang": 3,
        "club": "ST GREGOIRE",
        "pts": 6,
-       "j": 4,
+       "j": 5,
        "g": 2,
-       "p": 2
+       "p": 3
       },
       {
        "rang": 4,
@@ -5570,9 +5565,9 @@
        "rang": 6,
        "club": "DINARD",
        "pts": -3,
-       "j": 3,
+       "j": 4,
        "g": 0,
-       "p": 2
+       "p": 3
       }
      ],
      "matchs": [
@@ -5625,7 +5620,9 @@
        "dom": "LE RHEU 1",
        "j": 2,
        "ext": "DINARD",
-       "salle": "GYMNASE DU COSEC"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-0 25-0 25-0"
       },
       {
        "date": "2026-11-21",
@@ -5690,7 +5687,9 @@
        "dom": "LE RHEU 1",
        "j": 5,
        "ext": "ST GREGOIRE",
-       "salle": "GYMNASE DU COSEC"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-0 25-0 25-0"
       },
       {
        "date": "2026-12-19",
@@ -5708,8 +5707,8 @@
    "sur": 6,
    "pts": 6,
    "g": 2,
-   "p": 2,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "p": 3,
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M18F 1",
@@ -5971,7 +5970,7 @@
    "pts": 5,
    "g": 2,
    "p": 2,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M18F 2",
@@ -6226,7 +6225,7 @@
    "pts": 6,
    "g": 2,
    "p": 2,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M15F",
@@ -6473,7 +6472,9 @@
    "pts": 0,
    "g": 0,
    "p": 4,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-15T01:16:34+01:00",
+   "nonlu": true,
+   "raison": "aucun match dans la page de la poule MCF"
   },
   {
    "nom": "M15M",
@@ -6650,7 +6651,9 @@
    "pts": 10,
    "g": 3,
    "p": 1,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-15T01:16:34+01:00",
+   "nonlu": true,
+   "raison": "aucun match dans la page de la poule MMB"
   },
   {
    "nom": "M13F",
@@ -6873,7 +6876,7 @@
    ],
    "poule": "M13 féminines bronze poule C · VB GREGORIEN",
    "noteRang": "Classement de la poule pas encore publié.",
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "M13M",
@@ -7425,7 +7428,7 @@
    "pts": 13,
    "g": 4,
    "p": 1,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "Loisir Compet'Lib 2",
@@ -7679,7 +7682,7 @@
    "pts": 4,
    "g": 1,
    "p": 4,
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   }
  ],
  "coupes": [
@@ -7940,7 +7943,7 @@
     }
    ],
    "equipe": "N3M",
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "Coupe de Bretagne M18M",
@@ -8071,7 +8074,7 @@
     }
    ],
    "equipe": "M18M région",
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   },
   {
    "nom": "Coupe CD35 masculine",
@@ -8201,6 +8204,7 @@
       {
        "date": "2027-01-23",
        "dom": "BROCELIANDE 1",
+       "heure": "21:00",
        "j": 3,
        "ext": "ROMILLE 1",
        "salle": "SALLE DES SPORTS"
@@ -8209,7 +8213,7 @@
     }
    ],
    "equipe": "PRM",
-   "lu": "2026-12-15T01:16:34+01:00"
+   "lu": "2026-12-18T21:55:21+01:00"
   }
  ],
  "nonsuivies": [
@@ -8219,11 +8223,6 @@
    "source": "page club"
   },
   {
-   "code": "BCC",
-   "libelle": "Coupe de bretagne M18M pc",
-   "source": "page hebdo"
-  },
-  {
    "code": "BMB",
    "libelle": "M13 masculins et mixtes bronze B",
    "source": "page club"
@@ -8231,6 +8230,26 @@
   {
    "code": "CPO",
    "libelle": "M18M performance poule D",
+   "source": "page club"
+  },
+  {
+   "code": "MAM",
+   "libelle": "M15 masculins honneurs 2e phase poule argent",
+   "source": "page club"
+  },
+  {
+   "code": "MFB",
+   "libelle": "M15 filles honneurs 2e phase poule bronze",
+   "source": "page club"
+  },
+  {
+   "code": "MMO",
+   "libelle": "M15 masculins honneurs 2e phase poule or",
+   "source": "page club"
+  },
+  {
+   "code": "PHD",
+   "libelle": "M11 performance poule D",
    "source": "page club"
   },
   {
