@@ -1,16 +1,25 @@
 {
- "maj": "2026-12-20T14:57:32+01:00",
+ "maj": "2026-12-21T00:00:30+01:00",
  "equipes": [
   {
    "nom": "N3M",
    "prochain": {
-    "date": "2026-12-20",
-    "lieu": "D",
-    "adv": "ASPTT LAVAL 2",
+    "date": "2027-01-10",
+    "lieu": "E",
+    "adv": "CHATEAUBOURG MARPIRE VOLLEY 35",
     "heure": "15:00",
-    "salle": "COSEC"
+    "salle": "COMPLEXE SPORTIF AUGUSTE FAUVE"
    },
    "resultats": [
+    {
+     "date": "2026-12-20",
+     "lieu": "D",
+     "adv": "ASPTT LAVAL 2",
+     "pour": 3,
+     "contre": 0,
+     "sets": "25-19 25-21 25-18",
+     "heure": "15:00"
+    },
     {
      "date": "2026-12-06",
      "lieu": "E",
@@ -46,25 +55,9 @@
      "contre": 0,
      "sets": "25-18 28-26 25-15",
      "heure": "15:00"
-    },
-    {
-     "date": "2026-11-01",
-     "lieu": "E",
-     "adv": "HEOL SANTEC",
-     "pour": 0,
-     "contre": 3,
-     "sets": "14-25 24-26 23-25",
-     "heure": "15:00"
     }
    ],
    "avenir": [
-    {
-     "date": "2026-12-20",
-     "lieu": "D",
-     "adv": "ASPTT LAVAL 2",
-     "heure": "15:00",
-     "salle": "COSEC"
-    },
     {
      "date": "2027-01-10",
      "lieu": "E",
@@ -168,37 +161,45 @@
       {
        "rang": 2,
        "club": "C.P.B. RENNES 35",
-       "pts": 25,
-       "j": 9,
-       "g": 8,
+       "pts": 28,
+       "j": 10,
+       "g": 9,
        "p": 1
       },
       {
        "rang": 3,
        "club": "LES NEPTUNES NANTES VOLLEY ASSOCIATION",
-       "pts": 20,
-       "j": 9,
-       "g": 7,
+       "pts": 23,
+       "j": 10,
+       "g": 8,
        "p": 2
       },
       {
        "rang": 4,
        "club": "HEOL SANTEC",
-       "pts": 16,
-       "j": 9,
-       "g": 6,
+       "pts": 19,
+       "j": 10,
+       "g": 7,
        "p": 3
       },
       {
        "rang": 5,
        "club": "ASPTT LAVAL 2",
        "pts": 15,
-       "j": 9,
+       "j": 10,
        "g": 5,
-       "p": 4
+       "p": 5
       },
       {
        "rang": 6,
+       "club": "RENNES ETUDIANTS CLUB 3",
+       "pts": 14,
+       "j": 10,
+       "g": 5,
+       "p": 5
+      },
+      {
+       "rang": 7,
        "club": "CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR 2",
        "pts": 13,
        "j": 10,
@@ -206,52 +207,44 @@
        "p": 6
       },
       {
-       "rang": 7,
-       "club": "RENNES ETUDIANTS CLUB 3",
-       "pts": 11,
-       "j": 9,
-       "g": 4,
-       "p": 5
-      },
-      {
        "rang": 8,
-       "club": "JEANNE D ARC DE RENNES",
-       "pts": 11,
-       "j": 9,
-       "g": 3,
+       "club": "VOLLEY BALL GREGORIEN",
+       "pts": 12,
+       "j": 10,
+       "g": 4,
        "p": 6
       },
       {
        "rang": 9,
-       "club": "VOLLEY BALL GREGORIEN",
-       "pts": 9,
-       "j": 9,
+       "club": "JEANNE D ARC DE RENNES",
+       "pts": 11,
+       "j": 10,
        "g": 3,
-       "p": 6
+       "p": 7
       },
       {
        "rang": 10,
-       "club": "VOLLEY CLUB HEROUVILLE",
+       "club": "CHATEAUBOURG MARPIRE VOLLEY 35",
        "pts": 6,
-       "j": 9,
+       "j": 10,
        "g": 2,
-       "p": 7
+       "p": 8
       },
       {
        "rang": 11,
-       "club": "CHATEAUBOURG MARPIRE VOLLEY 35",
+       "club": "VOLLEY CLUB HEROUVILLE",
        "pts": 6,
-       "j": 9,
+       "j": 10,
        "g": 2,
-       "p": 7
+       "p": 8
       },
       {
        "rang": 12,
        "club": "PORNIC VOLLEY BALL",
        "pts": 3,
-       "j": 9,
+       "j": 10,
        "g": 1,
-       "p": 8
+       "p": 9
       }
      ],
      "matchs": [
@@ -799,7 +792,9 @@
        "heure": "16:00",
        "j": 10,
        "ext": "JEANNE D ARC DE RENNES",
-       "salle": "GYMNASE CDT BOUGOUIN"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-22 25-21 25-19"
       },
       {
        "date": "2026-12-19",
@@ -817,7 +812,9 @@
        "heure": "15:00",
        "j": 10,
        "ext": "PORNIC VOLLEY BALL",
-       "salle": "SALLE OMNISPORTS"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-17 25-16 25-23"
       },
       {
        "date": "2026-12-20",
@@ -825,7 +822,9 @@
        "heure": "15:00",
        "j": 10,
        "ext": "ASPTT LAVAL 2",
-       "salle": "COSEC"
+       "sd": 3,
+       "se": 0,
+       "sets": "25-19 25-21 25-18"
       },
       {
        "date": "2026-12-20",
@@ -833,7 +832,9 @@
        "heure": "16:00",
        "j": 10,
        "ext": "CHATEAUBOURG MARPIRE VOLLEY 35",
-       "salle": "JEAN JAHAN 2"
+       "sd": 3,
+       "se": 1,
+       "sets": "23-25 25-12 25-15 25-15"
       },
       {
        "date": "2026-12-20",
@@ -841,7 +842,9 @@
        "heure": "15:00",
        "j": 10,
        "ext": "RENNES ETUDIANTS CLUB 3",
-       "salle": "LAPORTE"
+       "sd": 0,
+       "se": 3,
+       "sets": "18-25 17-25 21-25"
       },
       {
        "date": "2027-01-10",
@@ -1423,12 +1426,12 @@
     }
    ],
    "poule": "Nationale 3 masculine · Poule F",
-   "rang": 9,
+   "rang": 8,
    "sur": 12,
-   "pts": 9,
-   "g": 3,
+   "pts": 12,
+   "g": 4,
    "p": 6,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "PNF",
@@ -1597,17 +1600,17 @@
       {
        "rang": 2,
        "club": "LANESTER LES DEUX RIVIERES VOLLEY-BALL",
-       "pts": 20,
-       "j": 8,
-       "g": 7,
+       "pts": 22,
+       "j": 9,
+       "g": 8,
        "p": 1
       },
       {
        "rang": 3,
        "club": "JEANNE D ARC DE RENNES",
-       "pts": 16,
-       "j": 8,
-       "g": 5,
+       "pts": 18,
+       "j": 9,
+       "g": 6,
        "p": 3
       },
       {
@@ -1620,19 +1623,19 @@
       },
       {
        "rang": 5,
+       "club": "LES BLEUETS PORTES DE BRETAGNE VB",
+       "pts": 14,
+       "j": 9,
+       "g": 5,
+       "p": 4
+      },
+      {
+       "rang": 6,
        "club": "VOLLEY BALL GREGORIEN",
        "pts": 14,
        "j": 9,
        "g": 4,
        "p": 5
-      },
-      {
-       "rang": 6,
-       "club": "LES BLEUETS PORTES DE BRETAGNE VB",
-       "pts": 13,
-       "j": 8,
-       "g": 5,
-       "p": 3
       },
       {
        "rang": 7,
@@ -1660,19 +1663,19 @@
       },
       {
        "rang": 10,
-       "club": "CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR",
-       "pts": 8,
+       "club": "ETOILE ST LAURENT VB METROPOLE BREST",
+       "pts": 9,
        "j": 9,
        "g": 3,
        "p": 6
       },
       {
        "rang": 11,
-       "club": "ETOILE ST LAURENT VB METROPOLE BREST",
+       "club": "CESSON VOLLEY SAINT-BRIEUC COTES D'ARMOR",
        "pts": 8,
-       "j": 8,
+       "j": 9,
        "g": 3,
-       "p": 5
+       "p": 6
       },
       {
        "rang": 12,
@@ -2180,7 +2183,9 @@
        "heure": "13:00",
        "j": 9,
        "ext": "JEANNE D ARC DE RENNES",
-       "salle": "PEN AR C'HLEUZ"
+       "sd": 2,
+       "se": 3,
+       "sets": "24-26 25-27 25-21 25-23 5-15"
       },
       {
        "date": "2026-12-20",
@@ -2218,7 +2223,9 @@
        "heure": "13:00",
        "j": 9,
        "ext": "LES BLEUETS PORTES DE BRETAGNE VB",
-       "salle": "COMPLEXE J.ZAY/L. LAGRANGE"
+       "sd": 3,
+       "se": 2,
+       "sets": "25-11 25-18 24-26 24-26 17-15"
       },
       {
        "date": "2027-01-10",
@@ -2848,12 +2855,12 @@
     }
    ],
    "poule": "Prenationale feminine",
-   "rang": 5,
+   "rang": 6,
    "sur": 12,
    "pts": 14,
    "g": 4,
    "p": 5,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "PRM",
@@ -3040,6 +3047,14 @@
       },
       {
        "rang": 7,
+       "club": "GUICHEN 2",
+       "pts": 8,
+       "j": 8,
+       "g": 3,
+       "p": 5
+      },
+      {
+       "rang": 8,
        "club": "UGS CESSON CHANTEPIE VERN 3",
        "pts": 6,
        "j": 8,
@@ -3047,20 +3062,12 @@
        "p": 6
       },
       {
-       "rang": 8,
+       "rang": 9,
        "club": "VALLONS de VILAINE 1",
        "pts": 6,
-       "j": 7,
+       "j": 8,
        "g": 2,
-       "p": 5
-      },
-      {
-       "rang": 9,
-       "club": "GUICHEN 2",
-       "pts": 5,
-       "j": 7,
-       "g": 2,
-       "p": 5
+       "p": 6
       },
       {
        "rang": 10,
@@ -3428,7 +3435,9 @@
        "heure": "21:00",
        "j": 8,
        "ext": "VALLONS de VILAINE 1",
-       "salle": "SALLE JEAN PIERRE LOUSSOUARN"
+       "sd": 3,
+       "se": 1,
+       "sets": "25-23 21-25 25-17 25-13"
       },
       {
        "date": "2026-12-19",
@@ -3877,7 +3886,7 @@
    "pts": 21,
    "g": 7,
    "p": 1,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "D1F",
@@ -4836,7 +4845,7 @@
    "pts": 8,
    "g": 3,
    "p": 4,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "D2M",
@@ -5211,7 +5220,7 @@
    "pts": 8,
    "g": 2,
    "p": 4,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M18M région",
@@ -5482,7 +5491,7 @@
    "pts": 2,
    "g": 1,
    "p": 0,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M18M départemental",
@@ -5542,7 +5551,7 @@
       },
       {
        "rang": 3,
-       "club": "ST GREGOIRE",
+       "club": "TINTENIAC",
        "pts": 6,
        "j": 5,
        "g": 2,
@@ -5550,10 +5559,10 @@
       },
       {
        "rang": 4,
-       "club": "TINTENIAC",
-       "pts": 3,
-       "j": 4,
-       "g": 1,
+       "club": "ST GREGOIRE",
+       "pts": 6,
+       "j": 5,
+       "g": 2,
        "p": 3
       },
       {
@@ -5567,8 +5576,8 @@
       {
        "rang": 6,
        "club": "DINARD",
-       "pts": -3,
-       "j": 4,
+       "pts": -6,
+       "j": 5,
        "g": 0,
        "p": 3
       }
@@ -5699,19 +5708,19 @@
        "dom": "DINARD",
        "j": 5,
        "ext": "TINTENIAC",
-       "salle": "HALLE MICHELET"
+       "illisible": true
       }
      ]
     }
    ],
    "noteResultats": "2 match(s) à lire sur FFvolley (forfait ou score non numérique).",
    "poule": "M18 masculins honneur poule B · ST GREGOIRE",
-   "rang": 3,
+   "rang": 4,
    "sur": 6,
    "pts": 6,
    "g": 2,
    "p": 3,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M18F 1",
@@ -5972,7 +5981,7 @@
    "pts": 6,
    "g": 2,
    "p": 3,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M18F 2",
@@ -6051,9 +6060,9 @@
       {
        "rang": 3,
        "club": "DINARD 2",
-       "pts": 6,
-       "j": 4,
-       "g": 2,
+       "pts": 8,
+       "j": 5,
+       "g": 3,
        "p": 2
       },
       {
@@ -6067,10 +6076,10 @@
       {
        "rang": 5,
        "club": "DINARD 3",
-       "pts": 3,
-       "j": 4,
+       "pts": 4,
+       "j": 5,
        "g": 1,
-       "p": 3
+       "p": 4
       },
       {
        "rang": 6,
@@ -6097,7 +6106,9 @@
        "heure": "15:00",
        "j": 1,
        "ext": "DINARD 3",
-       "salle": "HALLE MICHELET"
+       "sd": 3,
+       "se": 2,
+       "sets": "25-15 16-25 21-25 26-24 15-7"
       },
       {
        "date": "2026-10-03",
@@ -6226,7 +6237,7 @@
    "pts": 6,
    "g": 2,
    "p": 3,
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M15F",
@@ -6877,7 +6888,7 @@
    ],
    "poule": "M13 féminines bronze poule C · VB GREGORIEN",
    "noteRang": "Classement de la poule pas encore publié.",
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "M13M",
@@ -8004,7 +8015,7 @@
     }
    ],
    "equipe": "N3M",
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "Coupe de Bretagne M18M",
@@ -8135,7 +8146,7 @@
     }
    ],
    "equipe": "M18M région",
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   },
   {
    "nom": "Coupe CD35 masculine",
@@ -8274,7 +8285,7 @@
     }
    ],
    "equipe": "PRM",
-   "lu": "2026-12-20T14:57:32+01:00"
+   "lu": "2026-12-21T00:00:30+01:00"
   }
  ],
  "nonsuivies": [
