@@ -18,11 +18,11 @@ Le président (non développeur) pilote en français et valide chaque étape. R�
 python -m unittest discover -s tests
 node --test tests/test_page.js
 ```
-- `tests/test_collect.py` (89) : parsing sur de vraies pages FFvolley sauvegardées dans `tests/fixtures/*.html` (arbitres anonymisés).
-- `tests/test_programme.py` (48) : poules publiées, exempts, plateaux, contrôle par la page club, heure de Paris, copie de secours, anonymisation et crochets git.
-- `tests/test_heures.py` (26) : validation et refus de `heures.py`, `appliquer_heures`, persistance sur plusieurs collectes, contrôle de `heure.yml` et `collecte.yml` (liste déroulante = `EQUIPES`, horaires inchangés, `queue: max`, pas d'entrée dans un `run:`).
-- `tests/test_page.js` (121) : faux DOM. Il est plus permissif qu'un navigateur : un test vert ne prouve pas le rendu réel sur iPhone.
-- Méthode suivie : mutations volontaires (le test doit échouer), puis relecture par un sous-agent checker avant de conclure. Ne pas ajouter de test qui ne peut pas échouer.
+- `tests/test_collect.py` : parsing sur de vraies pages FFvolley sauvegardées dans `tests/fixtures/*.html` (arbitres anonymisés).
+- `tests/test_programme.py` : poules publiées, exempts, plateaux, contrôle par la page club, heure de Paris, copie de secours, anonymisation et crochets git.
+- `tests/test_heures.py` : validation et refus de `heures.py`, `appliquer_heures`, persistance sur plusieurs collectes, contrôle de `heure.yml` et `collecte.yml` (liste déroulante = `EQUIPES`, horaires inchangés, `queue: max`, pas d'entrée dans un `run:`).
+- `tests/test_page.js` : faux DOM. Il est plus permissif qu'un navigateur : un test vert ne prouve pas le rendu réel sur iPhone.
+- Méthode suivie : mutations volontaires (le test doit échouer), puis relecture par `checker` seulement dans une tâche /brain (règles du compte). Ne pas ajouter de test qui ne peut pas échouer.
 - Les tests de charte (couleurs) et d'adresses uniques par équipe sont actifs.
 - Nouvelle page FFvolley de test : l'enregistrer brute hors du dépôt, puis `python tests/anonymiser.py brut.html tests/fixtures/x.html`. Les arbitres sont dans DEUX emplacements (page club : dernière cellule de la ligne ; page de poule : cellule juste après les points « 075-059 »). Une page de poule enregistrée avec le seul motif de la page club a déjà laissé passer des noms réels.
 
@@ -42,8 +42,6 @@ Fond #111111, cartes #1F1F1F, texte blanc, accent orange #F26910 (jamais en text
 
 ## En attente / à surveiller
 Voir `ETAT.md` (état en cours, passages à vérifier, décisions ouvertes).
-
-Détail de la conception : archives ci-dessus (lecture seule).
 
 ## Détail
 Sources FFvolley et GitHub, décisions prises, pièges rencontrés : `reference/DETAIL.md` (lire la section utile avant de toucher à la collecte, aux workflows ou à l'affichage du plateau/exempt/« À domicile »). Le dossier `docs/` est le site publié : ne rien y mettre d'autre.
