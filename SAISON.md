@@ -125,6 +125,8 @@ D'autres lignes `ECHEC contrôle` possibles :
 | `match XXX0NN du JJ/MM listé par FFvolley, absent de la poule XXX` | FFvolley annonce pour le club un match que la poule lue ne contient pas : date ou poule changée, page en retard. Relance une collecte une heure plus tard ; si le message revient, demande à Claude Code de regarder |
 | `page club illisible, contrôle impossible` | FFvolley n'a pas répondu à la vérification. Relance une collecte plus tard |
 
+Quand FFvolley affiche sa page « Maintenance en cours » pour toutes les poules, la collecte reste verte (avertissement dans l'onglet Actions, pas d'e-mail) et le site garde ses dernières données. Toute autre panne reste rouge.
+
 ### Les deux issues pour une poule signalée
 
 1. **La suivre** : Claude Code l'ajoute à la configuration (`EQUIPES` ou `COUPES` dans `collect.py`). Le nom exact du club dans cette poule (« ST GREGOIRE 2 », « VB GREGORIEN »…) n'est jamais deviné : Claude le lit sur la page de la poule et te pose la question en cas de doute. Pour une équipe qui change de phase, la nouvelle poule s'ajoute **en seconde position** de la même équipe : la page affiche la poule où le club a des matchs, et les résultats des deux phases sont fusionnés.

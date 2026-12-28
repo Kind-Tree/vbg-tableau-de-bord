@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -192,6 +193,10 @@ def norm(s):
 
 class PouleIllisible(Exception):
     pass
+
+
+class Maintenance(PouleIllisible):
+    """FFvolley affiche sa page « Maintenance en cours » (HTTP 503) : panne annoncée, rien à corriger chez nous."""
 
 
 def titre_poule(page, code):
@@ -428,6 +433,17 @@ def analyser(page, cfg, aujourdhui, coupe=False, heure=None):
 
 
 # --------------------------------------------------------------------- réseau
+def page_de_maintenance(erreur):
+    """Vrai seulement pour un 503 dont le titre annonce la maintenance : un 503 ordinaire reste une panne."""
+    if erreur.code != 503:
+        return False
+    try:
+        texte = decoder(erreur.read())
+    except Exception:  # noqa: BLE001 - corps illisible : on ne conclut pas à une maintenance
+        return False
+    return re.search(r"<title>\s*maintenance en cours", texte, re.I) is not None
+
+
 def telecharger(url):
     derniere = None
     for essai in range(3):
@@ -442,6 +458,10 @@ def telecharger(url):
                     derniere = "page trop courte ou tronquée (%d octets)" % len(octets)
                 else:
                     derniere = "HTTP %s" % r.status
+        except urllib.error.HTTPError as e:
+            if page_de_maintenance(e):
+                raise Maintenance("FFvolley en maintenance (HTTP 503)") from None  # inutile d'insister
+            derniere = repr(e)
         except Exception as e:  # noqa: BLE001 - on veut tout rapporter
             derniere = repr(e)
         time.sleep(PAUSE * (essai + 1))
@@ -739,6 +759,7 @@ def main(argv=None):
         ancien = {}
 
     lus_eq, lus_co, echecs = {}, {}, {}
+    maintenance = True  # devient faux au premier échec d'une autre nature
     non_lues = set()  # codes des poules qui n'ont pas pu être lues (le contrôle les saute)
     cache = {}  # une seule requête par poule
     travaux = [(c, False, lus_eq) for c in EQUIPES if voulu(c)] + [(c, True, lus_co) for c in COUPES if voulu(c)]
@@ -756,6 +777,7 @@ def main(argv=None):
             print("OK   ", cfg["nom"])
         except PouleIllisible as e:
             echecs[cfg["nom"]] = str(e)
+            maintenance = maintenance and isinstance(e, Maintenance)
             non_lues |= {p["code"] for p in cfg["poules"] if (p["ent"], p["code"], p["club"]) not in cache}
             print("ECHEC", cfg["nom"], "-", e)
 
@@ -794,6 +816,10 @@ def main(argv=None):
         print("ECHEC contrôle :", message)
 
     if not lus_eq and not lus_co:
+        if echecs and maintenance:
+            # Code 0 : pas d'e-mail d'échec à chaque passage. « ::warning:: » : visible dans l'onglet Actions.
+            print("::warning::FFvolley est en maintenance : aucune poule lue, data.json inchangé.")
+            return 0
         print("Aucune poule lue : data.json inchangé.")
         return 1
     data = fusionner(ancien, lus_eq, lus_co,
