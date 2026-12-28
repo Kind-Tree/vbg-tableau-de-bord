@@ -177,16 +177,25 @@ test("Toutes les équipes : toutes les cartes, Coupes en fin de page si aucun ma
   assert.equal(t[0], "N3M");
 });
 
+// Un seul match de coupe à venir, le 12/12, toujours le même : les vraies coupes de data.json changent à chaque
+// collecte (un match joué passe dans « resultats ») et ne peuvent pas servir de repère de date.
+const donneesCoupeLe12 = () => {
+  const d = JSON.parse(JSON.stringify(DATA));
+  const match = { date: "2026-12-12", lieu: "D", adv: "ROMILLE", heure: "19:00", salle: null };
+  d.coupes = [{ nom: "Coupe de test", equipe: "N3M", prochain: match, resultats: [], avenir: [match], attente: [] }];
+  return d;
+};
+
 test("Toutes les équipes : Coupes en tête si un match de coupe a lieu dans les 7 jours", async () => {
-  const p = await charger({ aujourdhui: "2026-12-08T12:00:00Z" }); // prochain match de coupe : 12/12
+  const p = await charger({ donnees: donneesCoupeLe12(), aujourdhui: "2026-12-08T12:00:00Z" });
   await p.choisir("toutes");
   assert.equal(p.titres()[0], "Coupes");
 });
 
 test("ligne « Match de coupe cette semaine » : seulement en vue d'une équipe et dans les 7 jours", async () => {
-  const loin = await charger({ hash: "#n3m" });
+  const loin = await charger({ hash: "#n3m", donnees: donneesCoupeLe12() });
   assert.equal(loin.el("lien-coupe").hidden, true);
-  const p = await charger({ hash: "#n3m", aujourdhui: "2026-12-08T12:00:00Z" });
+  const p = await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-08T12:00:00Z" });
   assert.equal(p.el("lien-coupe").hidden, false);
   assert.match(HTML, /Match de coupe cette semaine/);
   await p.choisir("programme");
@@ -200,13 +209,13 @@ test("ligne « Match de coupe cette semaine » : seulement en vue d'une équipe 
 });
 
 test("un match de coupe passé ou à plus de 7 jours ne déclenche pas la ligne", async () => {
-  assert.equal((await charger({ hash: "#n3m", aujourdhui: "2026-12-04T12:00:00Z" })).el("lien-coupe").hidden, true); // 8 jours
-  assert.equal((await charger({ hash: "#n3m", aujourdhui: "2026-12-05T12:00:00Z" })).el("lien-coupe").hidden, false); // 7 jours
-  assert.equal((await charger({ hash: "#n3m", aujourdhui: "2026-12-13T12:00:00Z" })).el("lien-coupe").hidden, true); // passé
+  assert.equal((await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-04T12:00:00Z" })).el("lien-coupe").hidden, true); // 8 jours
+  assert.equal((await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-05T12:00:00Z" })).el("lien-coupe").hidden, false); // 7 jours
+  assert.equal((await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-13T12:00:00Z" })).el("lien-coupe").hidden, true); // passé
 });
 
 test("la ligne de coupe ouvre la carte Coupes", async () => {
-  const p = await charger({ hash: "#n3m", aujourdhui: "2026-12-08T12:00:00Z" });
+  const p = await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-08T12:00:00Z" });
   await p.clic("lien-coupe");
   assert.deepEqual(p.titres(), ["Coupes"]);
   assert.equal(p.location.hash, "#coupes");
@@ -834,7 +843,7 @@ test("données anciennes : seul le format ISO du collecteur est accepté, jamais
 
 // ---- Défauts mineurs (nuit du 16/11/2026) : focus, changement de date de Paris ----
 test("focus : après « Match de coupe cette semaine », le focus clavier passe au menu au lieu d'être perdu", async () => {
-  const p = await charger({ hash: "#n3m", aujourdhui: "2026-12-08T12:00:00Z" });
+  const p = await charger({ hash: "#n3m", donnees: donneesCoupeLe12(), aujourdhui: "2026-12-08T12:00:00Z" });
   assert.equal(p.el("lien-coupe").hidden, false);
   assert.equal(p.actif(), null);
   await p.clic("lien-coupe");
