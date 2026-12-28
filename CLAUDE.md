@@ -21,7 +21,7 @@ node --test tests/test_page.js
 - `tests/test_collect.py` : parsing sur de vraies pages FFvolley sauvegardées dans `tests/fixtures/*.html` (arbitres anonymisés).
 - `tests/test_programme.py` : poules publiées, exempts, plateaux, contrôle par la page club, heure de Paris, copie de secours, anonymisation et crochets git.
 - `tests/test_heures.py` : validation et refus de `heures.py`, `appliquer_heures`, persistance sur plusieurs collectes, contrôle de `heure.yml` et `collecte.yml` (liste déroulante = `EQUIPES`, horaires inchangés, `queue: max`, pas d'entrée dans un `run:`).
-- `tests/test_maintenance.py` : FFvolley en maintenance (503 + titre « Maintenance en cours » sur toutes les poules) = code 0, `data.json` intact ; toute autre panne reste rouge.
+- `tests/test_maintenance.py` : maintenance FFvolley = code 0 ; autre panne = rouge.
 - `tests/test_page.js` : faux DOM. Il est plus permissif qu'un navigateur : un test vert ne prouve pas le rendu réel sur iPhone.
 - Méthode suivie : mutations volontaires (le test doit échouer), puis relecture par `checker` seulement dans une tâche /brain (règles du compte). Ne pas ajouter de test qui ne peut pas échouer.
 - Les tests de charte (couleurs) et d'adresses uniques par équipe sont actifs.
