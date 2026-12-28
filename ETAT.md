@@ -2,6 +2,8 @@
 
 Mis à jour à la fin de chaque tâche. Le stable est dans CLAUDE.md.
 
+EN PAUSE depuis le 28/12, reprise à la rentrée (décision du président : il se sert peu de la page, tout en la jugeant pratique). À la reprise : 1) décider à qui et à quoi elle sert ; 2) configurer les nouvelles poules (voir « En attente »).
+
 ## Chantier « Programme » et « Poule » : en ligne depuis le 19/11
 Fusionné dans `main` en squash (PR n°1, `4789cab`). Collecte manuelle du 19/11 verte, 15 équipes avec `poules`, aucune non lue.
 
