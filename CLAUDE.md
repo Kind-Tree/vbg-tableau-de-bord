@@ -49,6 +49,6 @@ Sources FFvolley et GitHub, décisions prises, pièges rencontrés : `reference/
 
 ## Socle
 @ETAT.md
-- À la fin de chaque tâche, mets à jour ETAT.md (40 lignes au plus).
+- À la fin de chaque tâche, mets à jour ETAT.md.
 - Reprise sur un PC neuf : INSTALLATION.md. Envies futures : IDEES.md.
 - Un dépôt distant de sauvegarde existe (public) : pousse après chaque commit.
